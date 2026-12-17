@@ -1,0 +1,22 @@
+LA1B NOTES — My development environment
+Name / class:Haawin DIT2D
+
+1. Software and its purpose
+VS Code                 :Writing code
+Live Server (extension) :View webpage live 
+Browser + DevTools      :Insecpt and test device
+XAMPP (Apache)          :Local host web server
+Bootstrap CSS + JS      :to get compiled CSS and Javascript
+Bootstrap Icons         :featured-packed frontend icons toolkits
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      :http://localhost/dfk20013/LA1B/masa.php
+masa.php on Live Server :
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked :Page filled with CSS
+Local css/bootstrap.min.css, my page looked   :Plain page with HTML only
+One good point of a CDN                       :Can Edit before publishing it 
+One good point of a local copy                :
