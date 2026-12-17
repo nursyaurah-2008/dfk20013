@@ -1,5 +1,5 @@
 LA1C RESULTS — Plain HTML vs Bootstrap
-Name / class: Haawin (10DIT26F1193)
+Name / class: Nur Syaurah (10DIT26F1121)
 
 Part     | What changed with Bootstrap                              | Classes that did it
 Buttons  |Buttons look nicer with colours and designs               |btn, btn-primary, btn-success                                   |
@@ -11,8 +11,8 @@ Alert    |Warning message has colour and a close button             |alert, aler
 Modal    |A pop-up window appears in the centre                     |modal, modal-dialog, modal-content
 
 At phone width (375 px):
-- Plain blocks     :Stay mostly the same and may look messy
-- Bootstrap blocks :Automatically adjust to fit the phone screen
+- Plain blocks     :Stays the same and may look messy
+- Bootstrap blocks :Automatically adjust to fit the screen
 
 Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
 - Navbar menu
@@ -20,7 +20,7 @@ Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
 - Modal pop-up
 
 Which classes made the biggest difference, and why?
--Grid classes because they make the website fit different screen sizes.
+-Grid classes because websites fit different screen sizes.
 
 One situation where Bootstrap might not be the best choice:
--When I want to create my own design without following Bootstrap styles.
+-When creating my own design without following Bootstrap styles.
