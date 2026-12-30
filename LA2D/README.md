@@ -1,7 +1,7 @@
 # Info JTMK — pelan laman web
 
-- Nama:Haawin
-- No. pendaftaran: 10DIT26F1193
+- Nama:Nur Syaurah
+- No. pendaftaran: 10DIT26F1121
 - Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Seberang Perai)
 
 ## Halaman
